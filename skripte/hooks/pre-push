@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lokale Datenschutzprüfung vor jedem Push (aktivieren mit: git config core.hooksPath skripte/hooks).
+# Bricht den Push ab, wenn ein Commit nicht die neutrale Adresse trägt oder eine Datei eine fremde E-Mail enthält.
+exec python3 "$(git rev-parse --show-toplevel)/skripte/datenschutz.py"

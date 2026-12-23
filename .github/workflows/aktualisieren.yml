@@ -25,5 +25,6 @@ jobs:
           if git diff --cached --quiet; then echo "keine Änderungen"; exit 0; fi
           b="aktualisierung-$(date +%Y%m%d)"
           git -c user.name=HelveCalc -c user.email=noreply@helvecalc.ch commit -m "Feiertage aktualisieren"
+          python3 skripte/datenschutz.py   # Datenschutzprüfung vor dem Push, bricht bei Fund ab
           git push origin "HEAD:refs/heads/$b"
           gh issue create --repo "$REPO" --title "Feiertage aktualisieren ($(date +%Y))" --body "Der jährliche Export hat Änderungen gefunden und auf den Branch \`$b\` gelegt. Bitte Abweichungen gegen kantonale Quellen prüfen und dann von Hand einen Pull Request öffnen: https://github.com/$REPO/compare/main...$b"

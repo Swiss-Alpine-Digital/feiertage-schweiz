@@ -28,7 +28,7 @@ Als Kalender zum Abonnieren (ICS, mit Brückentag-Hinweisen) und als Tabelle pro
 
 Grundlage ist die Bibliothek [holidays](https://github.com/vacanza/holidays) (MIT-Lizenz), abgeglichen mit dem SECO-Anhang «Feiertage Schweiz», der Liste der kantonalen Feiertage des Bundesamts für Justiz und kantonalen Erlassen. Abweichungen zur Bibliothek sind im Exportskript mit Rechtsquelle dokumentiert. Die Daten werden jährlich und bei Gesetzesänderungen aktualisiert. Ein geplanter Lauf am 2. Januar legt Änderungen auf einen eigenen Branch und meldet sie als Issue; übernommen werden sie erst nach Prüfung per Pull Request.
 
-Jeder Push und Pull Request durchläuft eine Datenschutzprüfung (`skripte/datenschutz.py`): Commits nur mit neutraler Adresse, keine fremden E-Mail-Adressen in Dateien.
+Jeder Push und Pull Request durchläuft eine Datenschutzprüfung (`skripte/datenschutz.py`): Commits nur mit neutraler Adresse, keine fremden E-Mail-Adressen in Dateien. Sie läuft auch vor jedem Push: lokal über den Hook in `skripte/hooks/` (einmal pro Klon aktivieren: `git config core.hooksPath skripte/hooks`) und im jährlichen Workflow vor dem Push des Aktualisierungs-Branches.
 
 Fehler gefunden? Bitte ein Issue eröffnen, wenn möglich mit Link auf die kantonale Rechtsquelle.
 
