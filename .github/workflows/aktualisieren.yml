@@ -1,0 +1,29 @@
+# Öffentliches Repository: Actions-Minuten kostenlos, belastet das Kontingent von helvecalc nicht.
+# Schreibt nie direkt auf main und öffnet keinen Pull Request selbst. Bei Änderungen legt der Lauf einen
+# eigenen Branch an und eröffnet ein Issue mit dem Vergleichslink. Den Pull Request öffnet und prüft ein Mensch.
+# Rechte stehen nur hier: contents (Branch pushen) und issues (Hinweis). Keine Repo-Einstellung nötig,
+# insbesondere nicht «Allow GitHub Actions to create and approve pull requests».
+name: aktualisieren
+on:
+  schedule: [{ cron: '17 5 2 1 *' }]   # jährlich am 2. Januar (neues Jahr am Ende des Bereichs)
+  workflow_dispatch:
+permissions: {}
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    permissions: { contents: write, issues: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install holidays==0.110   # Version fixiert, Wechsel nur per Review
+      - run: python skripte/export.py $(date +%Y) $(( $(date +%Y) + 6 ))
+      - name: Branch und Hinweis nur bei Änderungen
+        env: { GH_TOKEN: '${{ github.token }}', REPO: '${{ github.repository }}' }
+        run: |
+          git add -A daten
+          if git diff --cached --quiet; then echo "keine Änderungen"; exit 0; fi
+          b="aktualisierung-$(date +%Y%m%d)"
+          git -c user.name=HelveCalc -c user.email=noreply@helvecalc.ch commit -m "Feiertage aktualisieren"
+          git push origin "HEAD:refs/heads/$b"
+          gh issue create --repo "$REPO" --title "Feiertage aktualisieren ($(date +%Y))" --body "Der jährliche Export hat Änderungen gefunden und auf den Branch \`$b\` gelegt. Bitte Abweichungen gegen kantonale Quellen prüfen und dann von Hand einen Pull Request öffnen: https://github.com/$REPO/compare/main...$b"

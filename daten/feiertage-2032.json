@@ -1,0 +1,1608 @@
+{
+ "jahr": 2032,
+ "stand": "2026-12-23",
+ "quelle": "holidays 0.110",
+ "kantone": {
+  "AG": {
+   "name": "Aargau",
+   "hinweis": "Gezählt ist die Regel der Bezirke Aarau, Brugg, Kulm, Lenzburg und Zofingen. In den Bezirken Baden, Bremgarten, Laufenburg, Muri, Rheinfelden und Zurzach gelten statt Berchtoldstag, Ostermontag, Pfingstmontag und Stephanstag Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Mariä Empfängnis (SECO-Anhang Feiertage, Stand 12.12.2024).",
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "AI": {
+   "name": "Appenzell Innerrhoden",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Appenzell Ausserrhoden",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "BE": {
+   "name": "Bern",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "BL": {
+   "name": "Basel-Landschaft",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "BS": {
+   "name": "Basel-Stadt",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "FR": {
+   "name": "Freiburg",
+   "hinweis": "Katholische und reformierte Gemeinden haben unterschiedliche Feiertage.",
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "ueblich"
+    }
+   ]
+  },
+  "GE": {
+   "name": "Genf",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-09-09",
+     "name": "Genfer Bettag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-31",
+     "name": "Wiederherstellung der Republik",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "GL": {
+   "name": "Glarus",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-04-01",
+     "name": "Näfelser Fahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "GR": {
+   "name": "Graubünden",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "JU": {
+   "name": "Jura",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-06-23",
+     "name": "Fest der Unabhängigkeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "LU": {
+   "name": "Luzern",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "NE": {
+   "name": "Neuenburg",
+   "hinweis": "Abweichende Regeln in der Gemeinde Le Landeron (zusätzlich Fronleichnam).",
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-01",
+     "name": "Jahrestag der Ausrufung der Republik",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "NW": {
+   "name": "Nidwalden",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-19",
+     "name": "Josefstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "ueblich"
+    }
+   ]
+  },
+  "OW": {
+   "name": "Obwalden",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-09-25",
+     "name": "Bruder Klaus",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "ueblich"
+    }
+   ]
+  },
+  "SG": {
+   "name": "St. Gallen",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "SH": {
+   "name": "Schaffhausen",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Solothurn",
+   "hinweis": "Im Bezirk Bucheggberg sind Fronleichnam, Mariä Himmelfahrt und Allerheiligen keine Feiertage.",
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "halbtag"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "SZ": {
+   "name": "Schwyz",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-06",
+     "name": "Heilige Drei Könige",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-19",
+     "name": "Josefstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "TG": {
+   "name": "Thurgau",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "TI": {
+   "name": "Tessin",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-06",
+     "name": "Heilige Drei Könige",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-19",
+     "name": "Josefstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-06-29",
+     "name": "Peter und Paul",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "UR": {
+   "name": "Uri",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-06",
+     "name": "Heilige Drei Könige",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-19",
+     "name": "Josefstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "VD": {
+   "name": "Waadt",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-09-20",
+     "name": "Bettagsmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    }
+   ]
+  },
+  "VS": {
+   "name": "Wallis",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-19",
+     "name": "Josefstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "ueblich"
+    }
+   ]
+  },
+  "ZG": {
+   "name": "Zug",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-05-27",
+     "name": "Fronleichnam",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-15",
+     "name": "Mariä Himmelfahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-11-01",
+     "name": "Allerheiligen",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-08",
+     "name": "Mariä Empfängnis",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "ueblich"
+    }
+   ]
+  },
+  "ZH": {
+   "name": "Zürich",
+   "hinweis": null,
+   "feiertage": [
+    {
+     "datum": "2032-01-01",
+     "name": "Neujahrstag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-01-02",
+     "name": "Berchtoldstag",
+     "art": "ueblich"
+    },
+    {
+     "datum": "2032-03-26",
+     "name": "Karfreitag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-03-28",
+     "name": "Ostersonntag",
+     "art": "sonntag"
+    },
+    {
+     "datum": "2032-03-29",
+     "name": "Ostermontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-01",
+     "name": "Tag der Arbeit",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-06",
+     "name": "Auffahrt",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-05-16",
+     "name": "Pfingstsonntag",
+     "art": "sonntag"
+    },
+    {
+     "datum": "2032-05-17",
+     "name": "Pfingstmontag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-08-01",
+     "name": "Nationalfeiertag",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-09-19",
+     "name": "Eidgenössischer Bettag",
+     "art": "sonntag"
+    },
+    {
+     "datum": "2032-12-25",
+     "name": "Weihnachten",
+     "art": "gesetzlich"
+    },
+    {
+     "datum": "2032-12-26",
+     "name": "Stephanstag",
+     "art": "gesetzlich"
+    }
+   ]
+  }
+ }
+}

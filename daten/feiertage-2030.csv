@@ -1,0 +1,290 @@
+﻿kanton;datum;name;art
+AG;2030-01-01;Neujahrstag;gesetzlich
+AG;2030-01-02;Berchtoldstag;gesetzlich
+AG;2030-04-19;Karfreitag;gesetzlich
+AG;2030-04-22;Ostermontag;gesetzlich
+AG;2030-05-30;Auffahrt;gesetzlich
+AG;2030-06-10;Pfingstmontag;gesetzlich
+AG;2030-06-20;Fronleichnam;ueblich
+AG;2030-08-01;Nationalfeiertag;gesetzlich
+AG;2030-08-15;Mariä Himmelfahrt;ueblich
+AG;2030-11-01;Allerheiligen;ueblich
+AG;2030-12-08;Mariä Empfängnis;ueblich
+AG;2030-12-25;Weihnachten;gesetzlich
+AG;2030-12-26;Stephanstag;gesetzlich
+AI;2030-01-01;Neujahrstag;gesetzlich
+AI;2030-04-19;Karfreitag;gesetzlich
+AI;2030-04-22;Ostermontag;gesetzlich
+AI;2030-05-30;Auffahrt;gesetzlich
+AI;2030-06-10;Pfingstmontag;gesetzlich
+AI;2030-06-20;Fronleichnam;gesetzlich
+AI;2030-08-01;Nationalfeiertag;gesetzlich
+AI;2030-08-15;Mariä Himmelfahrt;gesetzlich
+AI;2030-11-01;Allerheiligen;gesetzlich
+AI;2030-12-08;Mariä Empfängnis;gesetzlich
+AI;2030-12-25;Weihnachten;gesetzlich
+AI;2030-12-26;Stephanstag;gesetzlich
+AR;2030-01-01;Neujahrstag;gesetzlich
+AR;2030-04-19;Karfreitag;gesetzlich
+AR;2030-04-22;Ostermontag;gesetzlich
+AR;2030-05-30;Auffahrt;gesetzlich
+AR;2030-06-10;Pfingstmontag;gesetzlich
+AR;2030-08-01;Nationalfeiertag;gesetzlich
+AR;2030-12-25;Weihnachten;gesetzlich
+AR;2030-12-26;Stephanstag;gesetzlich
+BE;2030-01-01;Neujahrstag;gesetzlich
+BE;2030-01-02;Berchtoldstag;gesetzlich
+BE;2030-04-19;Karfreitag;gesetzlich
+BE;2030-04-22;Ostermontag;gesetzlich
+BE;2030-05-30;Auffahrt;gesetzlich
+BE;2030-06-10;Pfingstmontag;gesetzlich
+BE;2030-08-01;Nationalfeiertag;gesetzlich
+BE;2030-12-25;Weihnachten;gesetzlich
+BE;2030-12-26;Stephanstag;gesetzlich
+BL;2030-01-01;Neujahrstag;gesetzlich
+BL;2030-04-19;Karfreitag;gesetzlich
+BL;2030-04-22;Ostermontag;gesetzlich
+BL;2030-05-01;Tag der Arbeit;gesetzlich
+BL;2030-05-30;Auffahrt;gesetzlich
+BL;2030-06-10;Pfingstmontag;gesetzlich
+BL;2030-08-01;Nationalfeiertag;gesetzlich
+BL;2030-12-25;Weihnachten;gesetzlich
+BL;2030-12-26;Stephanstag;gesetzlich
+BS;2030-01-01;Neujahrstag;gesetzlich
+BS;2030-04-19;Karfreitag;gesetzlich
+BS;2030-04-22;Ostermontag;gesetzlich
+BS;2030-05-01;Tag der Arbeit;gesetzlich
+BS;2030-05-30;Auffahrt;gesetzlich
+BS;2030-06-10;Pfingstmontag;gesetzlich
+BS;2030-08-01;Nationalfeiertag;gesetzlich
+BS;2030-12-25;Weihnachten;gesetzlich
+BS;2030-12-26;Stephanstag;gesetzlich
+FR;2030-01-01;Neujahrstag;gesetzlich
+FR;2030-01-02;Berchtoldstag;ueblich
+FR;2030-04-19;Karfreitag;gesetzlich
+FR;2030-04-22;Ostermontag;ueblich
+FR;2030-05-30;Auffahrt;gesetzlich
+FR;2030-06-10;Pfingstmontag;ueblich
+FR;2030-08-01;Nationalfeiertag;gesetzlich
+FR;2030-12-25;Weihnachten;gesetzlich
+FR;2030-12-26;Stephanstag;ueblich
+GE;2030-01-01;Neujahrstag;gesetzlich
+GE;2030-04-19;Karfreitag;gesetzlich
+GE;2030-04-22;Ostermontag;gesetzlich
+GE;2030-05-30;Auffahrt;gesetzlich
+GE;2030-06-10;Pfingstmontag;gesetzlich
+GE;2030-08-01;Nationalfeiertag;gesetzlich
+GE;2030-09-05;Genfer Bettag;gesetzlich
+GE;2030-12-25;Weihnachten;gesetzlich
+GE;2030-12-31;Wiederherstellung der Republik;gesetzlich
+GL;2030-01-01;Neujahrstag;gesetzlich
+GL;2030-01-02;Berchtoldstag;ueblich
+GL;2030-04-04;Näfelser Fahrt;gesetzlich
+GL;2030-04-19;Karfreitag;gesetzlich
+GL;2030-04-22;Ostermontag;gesetzlich
+GL;2030-05-30;Auffahrt;gesetzlich
+GL;2030-06-10;Pfingstmontag;gesetzlich
+GL;2030-08-01;Nationalfeiertag;gesetzlich
+GL;2030-11-01;Allerheiligen;gesetzlich
+GL;2030-12-25;Weihnachten;gesetzlich
+GL;2030-12-26;Stephanstag;gesetzlich
+GR;2030-01-01;Neujahrstag;gesetzlich
+GR;2030-04-19;Karfreitag;gesetzlich
+GR;2030-04-22;Ostermontag;gesetzlich
+GR;2030-05-30;Auffahrt;gesetzlich
+GR;2030-06-10;Pfingstmontag;gesetzlich
+GR;2030-08-01;Nationalfeiertag;gesetzlich
+GR;2030-12-25;Weihnachten;gesetzlich
+GR;2030-12-26;Stephanstag;gesetzlich
+JU;2030-01-01;Neujahrstag;gesetzlich
+JU;2030-01-02;Berchtoldstag;gesetzlich
+JU;2030-04-19;Karfreitag;gesetzlich
+JU;2030-04-22;Ostermontag;gesetzlich
+JU;2030-05-01;Tag der Arbeit;gesetzlich
+JU;2030-05-30;Auffahrt;gesetzlich
+JU;2030-06-10;Pfingstmontag;gesetzlich
+JU;2030-06-20;Fronleichnam;gesetzlich
+JU;2030-06-23;Fest der Unabhängigkeit;gesetzlich
+JU;2030-08-01;Nationalfeiertag;gesetzlich
+JU;2030-08-15;Mariä Himmelfahrt;gesetzlich
+JU;2030-11-01;Allerheiligen;gesetzlich
+JU;2030-12-25;Weihnachten;gesetzlich
+LU;2030-01-01;Neujahrstag;gesetzlich
+LU;2030-01-02;Berchtoldstag;gesetzlich
+LU;2030-04-19;Karfreitag;gesetzlich
+LU;2030-04-22;Ostermontag;gesetzlich
+LU;2030-05-30;Auffahrt;gesetzlich
+LU;2030-06-10;Pfingstmontag;gesetzlich
+LU;2030-06-20;Fronleichnam;gesetzlich
+LU;2030-08-01;Nationalfeiertag;gesetzlich
+LU;2030-08-15;Mariä Himmelfahrt;gesetzlich
+LU;2030-11-01;Allerheiligen;gesetzlich
+LU;2030-12-08;Mariä Empfängnis;gesetzlich
+LU;2030-12-25;Weihnachten;gesetzlich
+LU;2030-12-26;Stephanstag;gesetzlich
+NE;2030-01-01;Neujahrstag;gesetzlich
+NE;2030-03-01;Jahrestag der Ausrufung der Republik;gesetzlich
+NE;2030-04-19;Karfreitag;gesetzlich
+NE;2030-05-01;Tag der Arbeit;gesetzlich
+NE;2030-05-30;Auffahrt;gesetzlich
+NE;2030-08-01;Nationalfeiertag;gesetzlich
+NE;2030-12-25;Weihnachten;gesetzlich
+NW;2030-01-01;Neujahrstag;gesetzlich
+NW;2030-01-02;Berchtoldstag;ueblich
+NW;2030-03-19;Josefstag;gesetzlich
+NW;2030-04-19;Karfreitag;gesetzlich
+NW;2030-04-22;Ostermontag;ueblich
+NW;2030-05-30;Auffahrt;gesetzlich
+NW;2030-06-10;Pfingstmontag;ueblich
+NW;2030-06-20;Fronleichnam;gesetzlich
+NW;2030-08-01;Nationalfeiertag;gesetzlich
+NW;2030-08-15;Mariä Himmelfahrt;gesetzlich
+NW;2030-11-01;Allerheiligen;gesetzlich
+NW;2030-12-08;Mariä Empfängnis;gesetzlich
+NW;2030-12-25;Weihnachten;gesetzlich
+NW;2030-12-26;Stephanstag;ueblich
+OW;2030-01-01;Neujahrstag;gesetzlich
+OW;2030-01-02;Berchtoldstag;ueblich
+OW;2030-04-19;Karfreitag;gesetzlich
+OW;2030-04-22;Ostermontag;ueblich
+OW;2030-05-30;Auffahrt;gesetzlich
+OW;2030-06-10;Pfingstmontag;ueblich
+OW;2030-06-20;Fronleichnam;gesetzlich
+OW;2030-08-01;Nationalfeiertag;gesetzlich
+OW;2030-08-15;Mariä Himmelfahrt;gesetzlich
+OW;2030-09-25;Bruder Klaus;gesetzlich
+OW;2030-11-01;Allerheiligen;gesetzlich
+OW;2030-12-08;Mariä Empfängnis;gesetzlich
+OW;2030-12-25;Weihnachten;gesetzlich
+OW;2030-12-26;Stephanstag;ueblich
+SG;2030-01-01;Neujahrstag;gesetzlich
+SG;2030-01-02;Berchtoldstag;ueblich
+SG;2030-04-19;Karfreitag;gesetzlich
+SG;2030-04-22;Ostermontag;gesetzlich
+SG;2030-05-30;Auffahrt;gesetzlich
+SG;2030-06-10;Pfingstmontag;gesetzlich
+SG;2030-08-01;Nationalfeiertag;gesetzlich
+SG;2030-11-01;Allerheiligen;gesetzlich
+SG;2030-12-25;Weihnachten;gesetzlich
+SG;2030-12-26;Stephanstag;gesetzlich
+SH;2030-01-01;Neujahrstag;gesetzlich
+SH;2030-01-02;Berchtoldstag;ueblich
+SH;2030-04-19;Karfreitag;gesetzlich
+SH;2030-04-22;Ostermontag;gesetzlich
+SH;2030-05-01;Tag der Arbeit;gesetzlich
+SH;2030-05-30;Auffahrt;gesetzlich
+SH;2030-06-10;Pfingstmontag;gesetzlich
+SH;2030-08-01;Nationalfeiertag;gesetzlich
+SH;2030-12-25;Weihnachten;gesetzlich
+SH;2030-12-26;Stephanstag;gesetzlich
+SO;2030-01-01;Neujahrstag;gesetzlich
+SO;2030-01-02;Berchtoldstag;ueblich
+SO;2030-04-19;Karfreitag;gesetzlich
+SO;2030-05-01;Tag der Arbeit;halbtag
+SO;2030-05-30;Auffahrt;gesetzlich
+SO;2030-06-20;Fronleichnam;gesetzlich
+SO;2030-08-01;Nationalfeiertag;gesetzlich
+SO;2030-08-15;Mariä Himmelfahrt;gesetzlich
+SO;2030-11-01;Allerheiligen;gesetzlich
+SO;2030-12-25;Weihnachten;gesetzlich
+SZ;2030-01-01;Neujahrstag;gesetzlich
+SZ;2030-01-06;Heilige Drei Könige;gesetzlich
+SZ;2030-03-19;Josefstag;gesetzlich
+SZ;2030-04-19;Karfreitag;gesetzlich
+SZ;2030-04-22;Ostermontag;gesetzlich
+SZ;2030-05-30;Auffahrt;gesetzlich
+SZ;2030-06-10;Pfingstmontag;gesetzlich
+SZ;2030-06-20;Fronleichnam;gesetzlich
+SZ;2030-08-01;Nationalfeiertag;gesetzlich
+SZ;2030-08-15;Mariä Himmelfahrt;gesetzlich
+SZ;2030-11-01;Allerheiligen;gesetzlich
+SZ;2030-12-08;Mariä Empfängnis;gesetzlich
+SZ;2030-12-25;Weihnachten;gesetzlich
+SZ;2030-12-26;Stephanstag;gesetzlich
+TG;2030-01-01;Neujahrstag;gesetzlich
+TG;2030-01-02;Berchtoldstag;gesetzlich
+TG;2030-04-19;Karfreitag;gesetzlich
+TG;2030-04-22;Ostermontag;gesetzlich
+TG;2030-05-01;Tag der Arbeit;gesetzlich
+TG;2030-05-30;Auffahrt;gesetzlich
+TG;2030-06-10;Pfingstmontag;gesetzlich
+TG;2030-08-01;Nationalfeiertag;gesetzlich
+TG;2030-12-25;Weihnachten;gesetzlich
+TG;2030-12-26;Stephanstag;gesetzlich
+TI;2030-01-01;Neujahrstag;gesetzlich
+TI;2030-01-06;Heilige Drei Könige;gesetzlich
+TI;2030-03-19;Josefstag;gesetzlich
+TI;2030-04-22;Ostermontag;gesetzlich
+TI;2030-05-01;Tag der Arbeit;gesetzlich
+TI;2030-05-30;Auffahrt;gesetzlich
+TI;2030-06-10;Pfingstmontag;gesetzlich
+TI;2030-06-20;Fronleichnam;gesetzlich
+TI;2030-06-29;Peter und Paul;gesetzlich
+TI;2030-08-01;Nationalfeiertag;gesetzlich
+TI;2030-08-15;Mariä Himmelfahrt;gesetzlich
+TI;2030-11-01;Allerheiligen;gesetzlich
+TI;2030-12-08;Mariä Empfängnis;gesetzlich
+TI;2030-12-25;Weihnachten;gesetzlich
+TI;2030-12-26;Stephanstag;gesetzlich
+UR;2030-01-01;Neujahrstag;gesetzlich
+UR;2030-01-06;Heilige Drei Könige;gesetzlich
+UR;2030-03-19;Josefstag;gesetzlich
+UR;2030-04-19;Karfreitag;gesetzlich
+UR;2030-04-22;Ostermontag;gesetzlich
+UR;2030-05-30;Auffahrt;gesetzlich
+UR;2030-06-10;Pfingstmontag;gesetzlich
+UR;2030-06-20;Fronleichnam;gesetzlich
+UR;2030-08-01;Nationalfeiertag;gesetzlich
+UR;2030-08-15;Mariä Himmelfahrt;gesetzlich
+UR;2030-11-01;Allerheiligen;gesetzlich
+UR;2030-12-08;Mariä Empfängnis;gesetzlich
+UR;2030-12-25;Weihnachten;gesetzlich
+UR;2030-12-26;Stephanstag;gesetzlich
+VD;2030-01-01;Neujahrstag;gesetzlich
+VD;2030-01-02;Berchtoldstag;gesetzlich
+VD;2030-04-19;Karfreitag;gesetzlich
+VD;2030-04-22;Ostermontag;gesetzlich
+VD;2030-05-30;Auffahrt;gesetzlich
+VD;2030-06-10;Pfingstmontag;gesetzlich
+VD;2030-08-01;Nationalfeiertag;gesetzlich
+VD;2030-09-16;Bettagsmontag;gesetzlich
+VD;2030-12-25;Weihnachten;gesetzlich
+VS;2030-01-01;Neujahrstag;gesetzlich
+VS;2030-01-02;Berchtoldstag;ueblich
+VS;2030-03-19;Josefstag;gesetzlich
+VS;2030-04-22;Ostermontag;ueblich
+VS;2030-05-30;Auffahrt;gesetzlich
+VS;2030-06-10;Pfingstmontag;ueblich
+VS;2030-06-20;Fronleichnam;gesetzlich
+VS;2030-08-01;Nationalfeiertag;gesetzlich
+VS;2030-08-15;Mariä Himmelfahrt;gesetzlich
+VS;2030-11-01;Allerheiligen;gesetzlich
+VS;2030-12-08;Mariä Empfängnis;gesetzlich
+VS;2030-12-25;Weihnachten;gesetzlich
+VS;2030-12-26;Stephanstag;ueblich
+ZG;2030-01-01;Neujahrstag;gesetzlich
+ZG;2030-01-02;Berchtoldstag;ueblich
+ZG;2030-04-19;Karfreitag;gesetzlich
+ZG;2030-04-22;Ostermontag;ueblich
+ZG;2030-05-30;Auffahrt;gesetzlich
+ZG;2030-06-10;Pfingstmontag;ueblich
+ZG;2030-06-20;Fronleichnam;gesetzlich
+ZG;2030-08-01;Nationalfeiertag;gesetzlich
+ZG;2030-08-15;Mariä Himmelfahrt;gesetzlich
+ZG;2030-11-01;Allerheiligen;gesetzlich
+ZG;2030-12-08;Mariä Empfängnis;gesetzlich
+ZG;2030-12-25;Weihnachten;gesetzlich
+ZG;2030-12-26;Stephanstag;ueblich
+ZH;2030-01-01;Neujahrstag;gesetzlich
+ZH;2030-01-02;Berchtoldstag;ueblich
+ZH;2030-04-19;Karfreitag;gesetzlich
+ZH;2030-04-21;Ostersonntag;sonntag
+ZH;2030-04-22;Ostermontag;gesetzlich
+ZH;2030-05-01;Tag der Arbeit;gesetzlich
+ZH;2030-05-30;Auffahrt;gesetzlich
+ZH;2030-06-09;Pfingstsonntag;sonntag
+ZH;2030-06-10;Pfingstmontag;gesetzlich
+ZH;2030-08-01;Nationalfeiertag;gesetzlich
+ZH;2030-09-15;Eidgenössischer Bettag;sonntag
+ZH;2030-12-25;Weihnachten;gesetzlich
+ZH;2030-12-26;Stephanstag;gesetzlich

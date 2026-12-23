@@ -1,0 +1,14 @@
+# Schutz gegen versehentliche Veröffentlichung persönlicher Daten: läuft bei jedem Push und Pull Request.
+# Schlägt fehl, wenn ein Commit nicht mit der neutralen Adresse erstellt wurde oder eine Datei eine
+# fremde E-Mail-Adresse enthält. Nur Leserechte.
+name: datenschutz
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: python3 skripte/datenschutz.py
